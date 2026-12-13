@@ -7,3 +7,5 @@ Drafts live outside `skills/` so `npx skills add` and plugin manifests never ins
 ```bash
 ./scripts/link-skills.sh --drafts
 ```
+
+- [`duck`](./duck/SKILL.md) — Rubber-duck debugging for a prod issue or bug, or a single-pathway trace walkthrough with Mermaid diagrams and exact `file:line` citations.
