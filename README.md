@@ -75,4 +75,4 @@ Most agent skill packs focus on web app boilerplate. These target the failure mo
 
 MIT — see [LICENSE](./LICENSE).
 
-Banner imagery rotates via [`cdn.minha.sh/banners/skills`](https://cdn.minha.sh/banners/skills?theme=light) across Bayer8-dithered engineering and aerospace photography (NASA public domain: ISS, Artemis II, Goldstone DSN; ESO CC BY 4.0: ALMA; Wikimedia Commons CC BY-SA: UCSD Geisel Library, Millau Viaduct), adapted from the dithering pipeline in [`bhavnicksm/radio`](https://github.com/bhavnicksm/radio).
+Banner imagery rotates via [`cdn.minha.sh/banners/skills`](https://cdn.minha.sh/banners/skills?theme=light) across 10 Bayer8-dithered engineering and aerospace subjects (NASA public domain: ISS, JWST, Artemis II, Goldstone DSN; ESO CC BY 4.0: ALMA, Paranal Observatory; Wikimedia Commons CC BY / CC BY-SA: VLA, UCSD Geisel Library, Golden Gate Bridge, Millau Viaduct), adapted from the dithering pipeline in [`bhavnicksm/radio`](https://github.com/bhavnicksm/radio).
