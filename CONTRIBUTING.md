@@ -6,7 +6,8 @@ Each promoted skill lives in a flat directory under `skills/<skill-name>/` with 
 
 ```text
 skills/<skill-name>/
-├── SKILL.md           # YAML frontmatter + concise instructions (<500 lines)
+├── SKILL.md           # YAML frontmatter + concise agent instructions (<500 lines)
+├── README.md          # Human-facing argument for why the skill exists + example
 ├── references/        # Optional deep-dive docs loaded only when needed
 └── scripts/           # Optional helper/validation scripts
 ```
