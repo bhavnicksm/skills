@@ -1,0 +1,18 @@
+{
+  "name": "bhavnicksm-skills",
+  "owner": {
+    "name": "Bhavnick Minhas",
+    "url": "https://minha.sh"
+  },
+  "metadata": {
+    "description": "Agent skills for systems, AI infra, and honest engineering."
+  },
+  "plugins": [
+    {
+      "name": "bhavnicksm-skills",
+      "source": "./",
+      "description": "Agent skills for systems, AI infra, and honest engineering — small, composable, and hackable.",
+      "version": "0.1.0"
+    }
+  ]
+}

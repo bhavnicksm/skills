@@ -1,2 +1,78 @@
-# skills
-Agent skills for systems, AI infra, and honest engineering — small, composable, and hackable.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png" />
+    <img alt="Skills" src="./assets/banner-light.png" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <strong>Agent skills for operators who still read the code.</strong><br />
+  Small, composable workflows for systems, AI infrastructure, and honest engineering.
+</p>
+
+---
+
+AI is a force multiplier on whoever is holding it. These skills exist to keep judgment, measurements, and comprehension on the human side of the loop — without bolting a 40-step ceremony onto every task.
+
+Works with **Devin**, **Claude Code**, **Codex**, **OpenCode**, **Cursor**, and any harness supporting the [Agent Skills spec](https://agentskills.io/specification).
+
+## Install
+
+<details>
+<summary><strong>Any agent via <code>npx skills</code></strong> (Claude Code, Codex, OpenCode, Cursor, Devin, 75+ harnesses)</summary>
+
+```bash
+# Install all promoted skills
+npx skills add bhavnicksm/skills
+
+# Or install a single skill
+npx skills add bhavnicksm/skills --skill <skill-name>
+```
+
+</details>
+
+<details>
+<summary><strong>Local symlink (auto-updates on <code>git pull</code>)</strong></summary>
+
+```bash
+git clone https://github.com/bhavnicksm/skills.git
+cd skills
+./scripts/link-skills.sh
+```
+
+Symlinks every active skill under `engineering/`, `productivity/`, and `in-progress/` into `~/.claude/skills` and `~/.agents/skills`.
+
+</details>
+
+<details>
+<summary><strong>Native plugin manifests</strong></summary>
+
+This repo includes native plugin manifests for `.devin-plugin/`, `.claude-plugin/`, `.codex-plugin/`, and `.cursor-plugin/`.
+
+</details>
+
+## Why These Skills Exist
+
+Most agent skill packs focus on web app boilerplate. These target the failure modes I actually hit building systems, search, and AI infra:
+
+1. **Comprehension debt** — The agent shipped the diff, tests pass, and you couldn't debug it at 2am. Skills here force reconstruction and adversarial questioning before moving on.
+2. **Agent psychosis** — *"88ms → 2ms"* with no fixed baseline, hardware pin, or profile. Benchmarks require before/after numbers and deleting variants that didn't actually win.
+3. **Evaluation theater** — Retrieval and agent evals with leaky candidate pools, missing BM25/dense baselines, or unmeasured latency and token costs.
+4. **Fragile environment loops** — Declarative NixOS flakes and edge deploys broken by skipped dry-builds or unverified live checks.
+
+## Skills
+
+| Bucket | Status | Description |
+| --- | --- | --- |
+| [`skills/engineering/`](./skills/engineering/README.md) | Promoted | Systems, benchmarking, IR/agent evals, NixOS, and infra workflows |
+| [`skills/productivity/`](./skills/productivity/README.md) | Promoted | Deliberate learning (`understand-loop`) and technical writing |
+| [`skills/in-progress/`](./skills/in-progress/README.md) | Beta | Experimental skills being dogfooded before promotion |
+
+> Looking for generic TDD, planning, or frontend polish skills? Use [obra/superpowers](https://github.com/obra/superpowers), [mattpocock/skills](https://github.com/mattpocock/skills), or [pbakaus/impeccable](https://github.com/pbakaus/impeccable) alongside this repo.
+
+## License & Credits
+
+MIT — see [LICENSE](./LICENSE).
+
+Banner architecture photography adapted from UCSD Geisel Library (Wikimedia Commons, CC BY-SA 4.0), Bayer8-dithered using the ordered dithering pipeline from [`bhavnicksm/radio`](https://github.com/bhavnicksm/radio).

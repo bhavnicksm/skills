@@ -1,0 +1,20 @@
+{
+  "name": "bhavnicksm-skills",
+  "version": "0.1.0",
+  "description": "Agent skills for systems, AI infra, and honest engineering — small, composable, and hackable.",
+  "author": {
+    "name": "Bhavnick Minhas",
+    "url": "https://minha.sh"
+  },
+  "homepage": "https://github.com/bhavnicksm/skills",
+  "repository": "https://github.com/bhavnicksm/skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "systems",
+    "ai-infra",
+    "benchmarking",
+    "nixos"
+  ],
+  "skills": []
+}
