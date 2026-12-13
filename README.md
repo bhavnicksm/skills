@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png" />
-    <img alt="Skills" src="./assets/banner-light.png" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.minha.sh/banners/skills?theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.minha.sh/banners/skills?theme=light" />
+    <img alt="Skills" src="https://cdn.minha.sh/banners/skills?theme=light" width="100%" />
   </picture>
 </p>
 
@@ -75,4 +75,4 @@ Most agent skill packs focus on web app boilerplate. These target the failure mo
 
 MIT — see [LICENSE](./LICENSE).
 
-Banner architecture photography adapted from UCSD Geisel Library (Wikimedia Commons, CC BY-SA 4.0), Bayer8-dithered using the ordered dithering pipeline from [`bhavnicksm/radio`](https://github.com/bhavnicksm/radio).
+Banner imagery rotates via [`cdn.minha.sh/banners/skills`](https://cdn.minha.sh/banners/skills?theme=light) across Bayer8-dithered engineering and aerospace photography (NASA public domain: ISS, Artemis II, Goldstone DSN; ESO CC BY 4.0: ALMA; Wikimedia Commons CC BY-SA: UCSD Geisel Library, Millau Viaduct), adapted from the dithering pipeline in [`bhavnicksm/radio`](https://github.com/bhavnicksm/radio).
