@@ -16,5 +16,7 @@
     "benchmarking",
     "nixos"
   ],
-  "skills": []
+  "skills": [
+    "./skills"
+  ]
 }

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate SKILL.md frontmatter and plugin manifests across the repository."""
+"""Validate SKILL.md frontmatter, layout, and plugin manifests."""
 
 from __future__ import annotations
 
@@ -11,7 +11,7 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
-SKILLS_DIR = ROOT / "skills"
+SKILL_ROOTS = [ROOT / "skills", ROOT / "drafts"]
 NAME_RE = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 MANIFEST_PATHS = [
     ROOT / ".devin-plugin" / "plugin.json",
@@ -43,41 +43,57 @@ def extract_frontmatter(path: Path) -> tuple[dict | None, str | None]:
 
 def validate_skills() -> list[str]:
     errors: list[str] = []
-    skill_files = sorted(SKILLS_DIR.rglob("SKILL.md"))
+    skill_files: list[Path] = []
     seen_names: dict[str, Path] = {}
 
-    for path in skill_files:
-        rel = path.relative_to(ROOT)
-        folder = path.parent.name
-        data, err = extract_frontmatter(path)
-        if err:
-            errors.append(f"{rel}: {err}")
+    for base in SKILL_ROOTS:
+        if not base.exists():
             continue
+        for path in sorted(base.rglob("SKILL.md")):
+            skill_files.append(path)
+            rel = path.relative_to(ROOT)
+            parts = path.relative_to(base).parts
+            if len(parts) != 2:
+                errors.append(f"{rel}: expected flat layout '{base.name}/<skill-name>/SKILL.md'")
+                continue
 
-        assert data is not None
-        name = data.get("name")
-        desc = data.get("description")
+            folder = path.parent.name
+            data, err = extract_frontmatter(path)
+            if err:
+                errors.append(f"{rel}: {err}")
+                continue
 
-        if not isinstance(name, str) or not name.strip():
-            errors.append(f"{rel}: missing required 'name' field")
-        else:
-            if not NAME_RE.match(name):
-                errors.append(f"{rel}: 'name' ({name!r}) must be lowercase kebab-case")
-            if name != folder:
-                errors.append(f"{rel}: 'name' ({name!r}) must match folder name ({folder!r})")
-            if name in seen_names:
-                errors.append(f"{rel}: duplicate skill name {name!r} (also in {seen_names[name]})")
+            assert data is not None
+            name = data.get("name")
+            desc = data.get("description")
+
+            if not isinstance(name, str) or not name.strip():
+                errors.append(f"{rel}: missing required 'name' field")
             else:
-                seen_names[name] = rel
+                if not NAME_RE.match(name):
+                    errors.append(f"{rel}: 'name' ({name!r}) must be lowercase kebab-case")
+                if name != folder:
+                    errors.append(f"{rel}: 'name' ({name!r}) must match folder name ({folder!r})")
+                if name in seen_names:
+                    errors.append(f"{rel}: duplicate skill name {name!r} (also in {seen_names[name]})")
+                else:
+                    seen_names[name] = rel
 
-        if not isinstance(desc, str) or not desc.strip():
-            errors.append(f"{rel}: missing required 'description' field")
-        elif len(desc) > 1024:
-            errors.append(f"{rel}: 'description' exceeds 1024 characters ({len(desc)})")
+            if not isinstance(desc, str) or not desc.strip():
+                errors.append(f"{rel}: missing required 'description' field")
+            elif len(desc) > 1024:
+                errors.append(f"{rel}: 'description' exceeds 1024 characters ({len(desc)})")
 
-        line_count = len(path.read_text(encoding="utf-8").splitlines())
-        if line_count > 500:
-            errors.append(f"{rel}: SKILL.md is {line_count} lines (max 500; move deep docs to references/)")
+            if "disable-model-invocation" in data and not isinstance(
+                data["disable-model-invocation"], bool
+            ):
+                errors.append(f"{rel}: 'disable-model-invocation' must be a boolean")
+
+            line_count = len(path.read_text(encoding="utf-8").splitlines())
+            if line_count > 500:
+                errors.append(
+                    f"{rel}: SKILL.md is {line_count} lines (max 500; move deep docs to references/)"
+                )
 
     print(f"Checked {len(skill_files)} SKILL.md file(s).")
     return errors

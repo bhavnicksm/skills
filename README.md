@@ -15,7 +15,7 @@
 
 AI is a force multiplier on whoever is holding it. These skills exist to keep judgment, measurements, and comprehension on the human side of the loop — without bolting a 40-step ceremony onto every task.
 
-Works with **Devin**, **Claude Code**, **Codex**, **OpenCode**, **Cursor**, and any harness supporting the [Agent Skills spec](https://agentskills.io/specification).
+Works with **Devin**, **Claude Code**, **Codex**, **OpenCode**, **Cursor**, **Nix / Home Manager**, and any harness supporting the [Agent Skills spec](https://agentskills.io/specification).
 
 ## Install
 
@@ -33,22 +33,38 @@ npx skills add bhavnicksm/skills --skill <skill-name>
 </details>
 
 <details>
+<summary><strong>Nix flake / Home Manager</strong> (declarative symlink across machines)</summary>
+
+```nix
+# flake.nix
+inputs.bhavnicksm-skills.url = "github:bhavnicksm/skills";
+
+# home.nix
+imports = [ inputs.bhavnicksm-skills.homeManagerModules.default ];
+programs.bhavnicksm-skills.enable = true;
+# Optional: programs.bhavnicksm-skills.skills = [ "understand-loop" "honest-benchmark" ];
+```
+
+</details>
+
+<details>
 <summary><strong>Local symlink (auto-updates on <code>git pull</code>)</strong></summary>
 
 ```bash
 git clone https://github.com/bhavnicksm/skills.git
 cd skills
-./scripts/link-skills.sh
+./scripts/link-skills.sh          # promoted skills/
+./scripts/link-skills.sh --drafts # also include drafts/
 ```
 
-Symlinks every active skill under `engineering/`, `productivity/`, and `in-progress/` into `~/.claude/skills` and `~/.agents/skills`.
+Symlinks skills into `~/.claude/skills` and `~/.agents/skills`.
 
 </details>
 
 <details>
 <summary><strong>Native plugin manifests</strong></summary>
 
-This repo includes native plugin manifests for `.devin-plugin/`, `.claude-plugin/`, `.codex-plugin/`, and `.cursor-plugin/`.
+This repo includes native plugin manifests for `.devin-plugin/`, `.claude-plugin/`, `.codex-plugin/`, and `.cursor-plugin/` pointing directly at `./skills`.
 
 </details>
 
@@ -63,13 +79,19 @@ Most agent skill packs focus on web app boilerplate. These target the failure mo
 
 ## Skills
 
-| Bucket | Status | Description |
-| --- | --- | --- |
-| [`skills/engineering/`](./skills/engineering/README.md) | Promoted | Systems, benchmarking, IR/agent evals, NixOS, and infra workflows |
-| [`skills/productivity/`](./skills/productivity/README.md) | Promoted | Deliberate learning (`understand-loop`) and technical writing |
-| [`skills/in-progress/`](./skills/in-progress/README.md) | Beta | Experimental skills being dogfooded before promotion |
+Skills are split by **invocation mode** so manual workflows never hijack normal coding sessions:
 
-> Looking for generic TDD, planning, or frontend polish skills? Use [obra/superpowers](https://github.com/obra/superpowers), [mattpocock/skills](https://github.com/mattpocock/skills), or [pbakaus/impeccable](https://github.com/pbakaus/impeccable) alongside this repo.
+### User-invoked (`disable-model-invocation: true`)
+Explicit workflows you call on demand (slash command / skill name).
+
+*(Coming soon.)*
+
+### Model-invoked
+Guardrails and domain checklists the agent auto-applies when relevant.
+
+*(Coming soon.)*
+
+> WIP skills live in [`drafts/`](./drafts/README.md) outside `skills/` so they are excluded from automatic installs. Looking for generic TDD, planning, or frontend polish skills? Use [obra/superpowers](https://github.com/obra/superpowers), [mattpocock/skills](https://github.com/mattpocock/skills), or [pbakaus/impeccable](https://github.com/pbakaus/impeccable) alongside this repo.
 
 ## License & Credits
 
