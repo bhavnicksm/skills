@@ -18,4 +18,4 @@ Drafts live outside `skills/` so `npx skills add` and plugin manifests never ins
 - **Hygiene:** `unslop` (strip AI tells from prose), `deslop` (pre-commit code slop cleanup)
 - **Perf engineering:** honest benchmarking, profiling, baseline-vs-treatment verification, deleting non-winners
 - **Explanation & comprehension:** `how` (subsystem mental models), `why` (design rationale & history), and companion explanation workflows alongside `/duck`
-- **Prompt & agent meta-workflows:** `/bruh` ("what did you do bruh?" — diff/session interrogation of what an agent or commit actually changed, assumed, or broke), `/swarm` (massively parallelize a task across partitioned subagents and synthesize the results)
+- **Prompt & agent meta-workflows:** `/bruh` ("what did you do bruh?" — diff/session interrogation of what an agent or commit actually changed, assumed, or broke), `/swarm` (massively parallelize a task across partitioned subagents and synthesize the results), `/bakeoff` (spin up parallel throwaway prototypes side-by-side — e.g. on a Paper canvas or standalone HTML canvas — to experience options firsthand before committing)
