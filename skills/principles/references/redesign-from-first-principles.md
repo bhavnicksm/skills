@@ -2,5 +2,5 @@
 
 When adding a new requirement to an existing system, don't bolt it on — redesign as if the requirement had been a day-one assumption.
 
-- Read all affected files holistically, ask what you would build from scratch with this requirement, and propagate through types, docs, and examples.
-- Think holistically, then deliver incrementally.
+- Read all affected files holistically and ask: "if we were writing this from scratch with this requirement on day one, what would we build?"
+- Redesign cleanly and propagate through every reference: types, docs, examples, and rationale — think holistically, then deliver incrementally.
