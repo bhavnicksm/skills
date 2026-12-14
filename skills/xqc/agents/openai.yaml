@@ -1,0 +1,5 @@
+interface:
+  display_name: "xQc"
+  short_description: "Decode rough novice prompts into senior domain terms, then execute"
+policy:
+  allow_implicit_invocation: false
