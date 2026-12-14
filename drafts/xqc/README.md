@@ -1,33 +1,29 @@
 # `/xqc`
 
-> High-entropy prompt translator — decodes fast, stream-of-consciousness brain-dumps and refines them with sharp, domain-specific vocabulary before execution.
+> Translates a rough, colloquial prompt into a precise actionable prompt with domain vocabulary, shows both versions, then executes — with built-in parallel swarm stages.
 
 ## Why this skill exists
 
-Half the time you know *exactly* what you want in your head, you just type it at 140wpm as a messy brain-dump (*"make the table not lag when scrolling, keep numbers lined up, don't re-render everything, feels snappy"*). Hand that raw prompt straight to an agent and you get one of two failure modes:
+Half the time you know what you want in your head, you just type it fast and colloquially (*"make the music dip while someone's talking"*). Hand that raw prompt straight to an agent and you usually hit one of two failure modes:
 
-1. **Average-of-the-internet slop.** Vague words (*"snappy"*, *"clean"*, *"fast"*) trigger generic boilerplate because the prompt never ruled out the bad implementations.
-2. **Death by clarifying questions.** The agent stalls with a 9-bullet questionnaire instead of translating your intent into concrete engineering terms.
+1. **Vague words yield generic output.** Loose phrasing leaves too much room open; the model guesses instead of mapping to the exact domain concept and expert method.
+2. **Stalled in Q&A or slow serial work.** Either the agent blocks on clarifying questions instead of acting on the plainest assumption, or it grinds sequentially when research and execution slices could run in parallel.
 
-`/xqc` sits in front of execution: it **decodes your high-entropy input, swaps fuzzy words for the exact vocabulary of the domain, and hands you a sharp prompt you can tweak or run immediately.**
+`/xqc` runs a 5-stage pipeline in one turn: **Interpret → Reframe → Sharpen → Translate → Execute** (with built-in parallel read-only and execution swarms, and a `"just rewrite"` / `"don't run"` guard when you only want the prompt).
 
 ## What it does differently
 
-- **Vocabulary that narrows the solution space.** Every upgraded term eliminates a concrete failure mode (`tabular-nums`, `zero-copy`, `idempotency key`, `composited transforms only`) — zero corporate thesaurus fluff.
-- **Grounded in your repo.** When run inside a codebase, it checks your actual stack and files so the refined prompt names real symbols instead of generic placeholders.
-- **Three tight blocks, no chatter.** A compact `raw → domain term` table, one copy-pasteable refined prompt, and at most 3 one-line assumptions you can flip before running.
-- **Translate-first guardrail.** Never starts editing files until you approve the refined prompt (unless you explicitly say *"translate and run"*).
+- **Shows Rough → Translated before acting.** Every non-obvious domain term gets a brief inline plain meaning so you can see exactly how your intent was mapped.
+- **Primary-source vocabulary, zero glossary shortcuts.** Uncertain domain terms are verified against docs, specs, or source — never invented jargon.
+- **Built-in swarm.** Launches parallel read-only agents during Reframe/Sharpen (domain terms, expert methods/checks, optional skeptic) and fans out independent execution slices with exclusive outputs and no recursion.
+- **Executes in the same turn.** No approval round-trip unless an action is destructive or irreversible; stops after Translate only if you say `"just rewrite"` or `"don't run"`.
+- **Secret-safe by default.** Redacts keys, tokens, and passwords in both versions and in any lookup.
 
 ## Example
 
-```text
-/xqc make the skills table feel super crisp, numbers shouldn't jump around, zero lag if we have 500 rows, no flash when switching human/agent
-```
-
-Outputs:
-- **Vocabulary Map:** `numbers shouldn't jump around` → `font-variant-numeric: tabular-nums`; `zero lag at 500 rows` → `DOM-filtered rows without full re-render / content-visibility: auto`; `no flash on toggle` → `CSS class toggle on <body> with SSR initial state`.
-- **Refined Prompt:** one tight, copy-pasteable specification using exact CSS/DOM terms and verifiable acceptance criteria.
-- **Assumptions to Flip:** 1–2 optional toggles (e.g. client-side filter vs URL query sync).
+- **Rough** — `"make the music dip while someone's talking"`
+- **Translated** — `"Apply sidechain ducking (lower the music gain whenever speech is present) so music dips under speech."`
+- **Execute & check** — applies the ducking and confirms music gain drops when speech is active and recovers in the gaps.
 
 ## Status & Install
 
@@ -39,6 +35,14 @@ npx skills add https://skills.minha.sh --skill xqc
 
 # Or link locally alongside promoted skills
 ./scripts/link-skills.sh --drafts
+```
+
+### OpenCode slash command (`~/.config/opencode/commands/xqc.md`)
+
+```markdown
+---
+description: Translate a rough prompt into a precise actionable one, show both, then execute. Explicit /xqc only.
+---
 ```
 
 Full agent instructions: [`SKILL.md`](./SKILL.md).
