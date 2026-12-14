@@ -1,12 +1,12 @@
 # `/swarm`
 
-> Always fan out a task across parallel subagents — research, adversarial review, or disjoint execution — with exclusive write ownership and verified synthesis.
+> Maximize throughput by fanning out across N parallel subagents (2 to 10+ workers) with exclusive write ownership, compact structured returns, and verified synthesis.
 
 ## What it does
 
-- **Always fans out when invoked:** partitions every request into 2+ parallel workers (even focused tasks split cleanly into distinct lenses like Explorer + Practitioner + Skeptic).
-- **Runs three clean parallel patterns:** read-only discovery, disjoint-file execution slices, and adversarial review.
-- **Enforces hard safety invariants:** exclusive file ownership per writer, no recursive spawning, secret/permission preservation, and sequential fallback only when a harness has no subagent tool.
+- **Scales to 10+ parallel tasks:** fans out one worker per file, module, item, hypothesis, or lens (and dispatches in waves if the harness caps concurrency).
+- **Supports high-throughput modes:** Map-Reduce / batch work, repo-wide sweeps, multi-hypothesis races, and focused multi-lens analysis.
+- **Protects parent context & safety:** enforces compact structured worker returns, exclusive write ownership (with shared-file edits serialized in the parent), no recursive spawning, and secret/permission boundaries.
 
 ## Install
 

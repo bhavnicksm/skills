@@ -1,29 +1,33 @@
 ---
 name: swarm
-description: Only when explicitly invoked. Always fan out the task across parallel subagents (research, adversarial review, or disjoint execution) with exclusive write ownership, no recursion, and verified synthesis.
+description: Only when explicitly invoked. Maximize throughput by fanning out across N parallel subagents (2 to 10+ workers) with exclusive write ownership, compact structured returns, no recursion, and verified synthesis.
 ---
 
 # swarm
 
-When invoked, **always fan out** across parallel subagents — do not collapse back into a single-agent pass unless the current harness has no subagent tool.
+When invoked, **always fan out** across as many independent parallel subagents as the work supports (2, 5, 10+, or one per item/module) to maximize throughput — never artificially cap at 2–3 workers.
 
-## Rules
+## Core Rules
 
-1. **Always partition & fan out:** Split the task into 2+ genuinely useful parallel workers right away. Even on a focused problem, split by distinct lenses (e.g., **Explorer** + **Practitioner** + **Skeptic**, or **Builder** + **Adversarial Reviewer**).
-2. **Fresh, scoped briefs:** Give each worker a tight, self-contained prompt with its exact question or file scope and expected output format. Never dump unrelated context.
-3. **Disjoint write ownership:** For execution slices, every worker owns an exclusive set of files. Serialize any shared or conflicting writes in the parent.
-4. **No recursion:** Workers must not spawn further subagents.
-5. **Preserve guards & secrets:** Never override an explicit rewrite-only/read-only constraint, widen authorized permissions, or expose raw credentials in briefs or outputs.
-6. **Harness fallback only:** Only run the partitioned passes sequentially inline if subagents are genuinely unavailable in the current harness, and say so explicitly.
+1. **Maximize useful parallelism:** Partition the work into the largest set of genuinely independent units (per file, per module, per item, per hypothesis, or per lens) and launch them together. If the harness caps simultaneous subagents, dispatch in waves until all units finish.
+2. **Fresh, self-contained briefs:** Give each worker only its exact unit, file scope, acceptance check, and a tight output schema. Never dump unrelated parent history.
+3. **Compact structured returns (protect parent context):** When running 10+ workers, require each worker to return a short, uniform summary (e.g., `status`, `changed files / findings`, `verification`, `gaps`) — not essays — so synthesis stays fast and accurate.
+4. **Disjoint write ownership:** Every writing worker owns an exclusive set of files or a dedicated branch/worktree. Serialize shared-file edits (lockfiles, indexes, configs) in the parent after workers return.
+5. **No recursion:** Workers do not spawn subagents.
+6. **Preserve guards & secrets:** Respect explicit read-only/rewrite-only limits, keep permissions scoped, and never expose raw credentials.
+7. **Harness fallback only:** Run partitioned units sequentially inline only if the harness has no subagent tool, and note that briefly.
 
-## Patterns
+## High-Throughput Swarm Modes
 
-- **Research / Discovery swarm (read-only):** Spawn 2–3 parallel readers — **Explorer** (codebase/primary-source facts), **Practitioner** (established methods, constraints, checks), and **Skeptic** (unknown unknowns, failure modes, weak assumptions).
-- **Execution swarm (disjoint writes):** Partition independent deliverables with exclusive file ownership, run them in parallel, then run integration/verification checks in the parent.
-- **Adversarial review swarm:** Run independent reviewers on the same diff/plan from distinct lenses (correctness/edge cases, security/invariants, simplicity) and resolve disagreements with evidence.
+Pick the shape that fits the job (or combine them):
+
+- **Map-Reduce / Batch (10+ independent tasks):** One worker per item — e.g., migrating 15 files, fixing 12 lint/type errors across packages, generating tests for every endpoint, or researching 10 libraries/repos in parallel.
+- **Repo-Wide Sweep:** Fan out one worker per directory, service, or route to audit security, performance, dead code, API contracts, or docs across the whole codebase in one pass.
+- **Multi-Hypothesis / Competitive:** Spawn N parallel workers to test competing root-cause theories, architectures, or implementations simultaneously; keep the verified winner and discard the rest.
+- **Focused Multi-Lens:** For a single complex problem that doesn't split by file, fan out by distinct angles (codebase facts, domain best practices, adversarial skeptic / edge cases).
 
 ## Synthesize & Verify
 
-1. Reconcile worker findings — resolve conflicts with primary sources, code citations, or test output rather than averaging opinions.
-2. Run final end-to-end verification (tests, builds, lint) in the parent after merging slices.
-3. Return one concise result with concrete evidence and any remaining gaps.
+1. Aggregate worker results into one clean table or unified diff; resolve conflicts with code, primary sources, or test output.
+2. Apply any serialized shared-file updates in the parent, then run final end-to-end verification (tests, build, lint).
+3. Report one concise summary with counts, concrete evidence, and any failed or remaining items.
