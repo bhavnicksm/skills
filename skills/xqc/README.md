@@ -1,3 +1,11 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./banner-light.svg" />
+    <img alt="/xqc" src="./banner-light.svg" width="100%" />
+  </picture>
+</p>
+
 # `/xqc`
 
 > The skill that lets you rageprompt like xQc does — translates a rough, colloquial prompt into a precise, self-contained actionable prompt with domain vocabulary, shows both versions, then executes.
@@ -26,8 +34,6 @@ Half the time you know what you want in your head, you just type it fast, messy,
 - **Execute & check** — configures the sidechain compressor and confirms music gain drops during speech and returns to unity in speech gaps.
 
 ## Status & Install
-
-Currently in **`drafts/`** (dogfooding before promotion to `skills/`).
 
 ```bash
 # Install directly from skills.minha.sh

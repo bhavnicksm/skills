@@ -1,3 +1,11 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./banner-light.svg" />
+    <img alt="/duck" src="./banner-light.svg" width="100%" />
+  </picture>
+</p>
+
 # `/duck`
 
 > Active rubber-duck debugging and single-pathway code tracing — read-only, grounded in exact `file:line` citations and Mermaid diagrams.
@@ -41,11 +49,9 @@ Followed by hop-by-hop `In → Out` data shapes, invariants at each line range, 
 
 ## Status & Install
 
-Currently in **`drafts/`** (dogfooding before promotion to `skills/`).
-
 ```bash
-# Link locally alongside promoted skills
-./scripts/link-skills.sh --drafts
+# Link locally
+./scripts/link-skills.sh
 ```
 
 Full agent instructions: [`SKILL.md`](./SKILL.md).

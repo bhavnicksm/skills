@@ -1,6 +1,6 @@
 # Contributing
 
-Each promoted skill lives in a flat directory under `skills/<skill-name>/` with a `SKILL.md` file following the [Agent Skills specification](https://agentskills.io/specification). Work-in-progress skills live under `drafts/<skill-name>/` so `npx skills add` and plugin manifests only ship promoted skills.
+Each skill lives directly in a flat directory under `skills/<skill-name>/` with a `SKILL.md` and `agents/openai.yaml` following the [Agent Skills specification](https://agentskills.io/specification).
 
 ## Skill Anatomy
 
@@ -33,11 +33,8 @@ description: What the skill does and when to use it.
 # Validate frontmatter, flat layout, and plugin manifests
 python3 scripts/check-frontmatter.py
 
-# Symlink promoted skills into ~/.claude/skills and ~/.agents/skills
+# Symlink skills into ~/.claude/skills and ~/.agents/skills
 ./scripts/link-skills.sh
-
-# Include drafts/ when dogfooding WIP skills
-./scripts/link-skills.sh --drafts
 ```
 
 > Note: Keep contributor rules in `CONTRIBUTING.md` rather than a root `AGENTS.md`, because harnesses like Devin inject a plugin's root `AGENTS.md` as an always-on rule in every session.

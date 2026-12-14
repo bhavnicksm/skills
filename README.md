@@ -53,8 +53,7 @@ programs.bhavnicksm-skills.enable = true;
 ```bash
 git clone https://github.com/bhavnicksm/skills.git
 cd skills
-./scripts/link-skills.sh          # promoted skills/
-./scripts/link-skills.sh --drafts # also include drafts/
+./scripts/link-skills.sh          # symlink all skills/
 ```
 
 Symlinks skills into `~/.claude/skills` and `~/.agents/skills`.
@@ -85,15 +84,25 @@ Skills are split by **invocation mode** so manual workflows never hijack normal 
 Explicit workflows you call on demand (slash command / skill name).
 
 - [`duck`](./skills/duck/SKILL.md) — Rubber-duck debugging and single-pathway trace walkthroughs.
-- [`xqc`](./skills/xqc/SKILL.md) — Decode rough intuition into senior domain concepts, then execute.
+- [`xqc`](./skills/xqc/SKILL.md) — Decode rough novice prompts into senior domain concepts, then execute.
 - [`swarm`](./skills/swarm/SKILL.md) — Split work into independent tasks and run them in parallel.
+- [`skill-issue`](./skills/skill-issue/SKILL.md) — Author 10 easy/medium/hard eval samples and benchmark a skill in isolation.
+- [`unslop`](./skills/unslop/SKILL.md) — Strip AI writing tells from prose while keeping the author's meaning and voice.
+- [`deslop`](./skills/deslop/SKILL.md) — Remove AI-generated code slop from a diff or files while preserving behavior.
+- [`10x`](./skills/10x/SKILL.md) — Honest, benchmark-driven optimization loop targeting a real 10x win.
+- [`how`](./skills/how/SKILL.md) — Build a clear, code-grounded mental model of how a subsystem works end-to-end.
+- [`why`](./skills/why/SKILL.md) — Uncover design rationale, tradeoffs, and git history behind why code exists as-is.
+- [`game`](./skills/game/SKILL.md) — Turn any topic or concept into a playable self-contained interactive HTML learning game.
+- [`bruh`](./skills/bruh/SKILL.md) — Skeptically audit a diff, commit, PR, or agent session for hidden assumptions and regressions.
+- [`bakeoff`](./skills/bakeoff/SKILL.md) — Build 3–6 throwaway parallel prototypes side-by-side on one Paper or HTML canvas.
+- [`cook`](./skills/cook/SKILL.md) — Autonomous multi-round visual/UI/3D/game polish loop with fixed captures and fresh critics.
 
 ### Model-invoked
 Guardrails and domain checklists the agent auto-applies when relevant.
 
 *(Coming soon.)*
 
-> WIP skills live in [`drafts/`](./drafts/README.md) outside `skills/` so they are excluded from automatic installs. Looking for generic TDD, planning, or frontend polish skills? Use [obra/superpowers](https://github.com/obra/superpowers), [mattpocock/skills](https://github.com/mattpocock/skills), or [pbakaus/impeccable](https://github.com/pbakaus/impeccable) alongside this repo.
+> Looking for generic TDD, planning, or frontend polish skills? Use [obra/superpowers](https://github.com/obra/superpowers), [mattpocock/skills](https://github.com/mattpocock/skills), or [pbakaus/impeccable](https://github.com/pbakaus/impeccable) alongside this repo.
 
 ## License & Credits
 

@@ -11,7 +11,7 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
-SKILL_ROOTS = [ROOT / "skills", ROOT / "drafts"]
+SKILL_ROOTS = [ROOT / "skills"]
 NAME_RE = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 MANIFEST_PATHS = [
     ROOT / ".devin-plugin" / "plugin.json",
