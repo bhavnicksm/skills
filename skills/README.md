@@ -10,7 +10,7 @@ All skills follow the [Agent Skills specification](https://agentskills.io/specif
 | [`/skill-issue`](./skill-issue/README.md) ([`SKILL.md`](./skill-issue/SKILL.md)) | Evaluation | User-invoked | Author 10 easy/medium/hard eval samples and benchmark a skill in isolation. | 80 |
 | [`/unslop`](./unslop/README.md) ([`SKILL.md`](./unslop/SKILL.md)) | Hygiene | User-invoked | Strip AI writing tells from prose while keeping the author's voice. | 14 |
 | [`/deslop`](./deslop/README.md) ([`SKILL.md`](./deslop/SKILL.md)) | Hygiene | User-invoked | Remove AI-generated code slop from a diff or files while preserving behavior. | 14 |
-| [`/10x`](./10x/README.md) ([`SKILL.md`](./10x/SKILL.md)) | Performance | User-invoked | Honest, benchmark-driven optimization loop targeting a real 10x win. | 14 |
+| [`/10x`](./10x/README.md) ([`SKILL.md`](./10x/SKILL.md)) | Performance | User-invoked | Hunt for a real 10x speedup via benchmark-driven profiling and iteration. | 15 |
 | [`/how`](./how/README.md) ([`SKILL.md`](./how/SKILL.md)) | Comprehension | User-invoked | Build a clear, code-grounded mental model of how a subsystem works. | 17 |
 | [`/why`](./why/README.md) ([`SKILL.md`](./why/SKILL.md)) | Comprehension | User-invoked | Uncover design rationale, tradeoffs, and git history behind code. | 17 |
 | [`/game`](./game/README.md) ([`SKILL.md`](./game/SKILL.md)) | Learning | User-invoked | Turn any topic or concept into a playable interactive learning game. | 14 |
