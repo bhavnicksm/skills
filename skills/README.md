@@ -21,3 +21,4 @@ All skills follow the [Agent Skills specification](https://agentskills.io/specif
 | [`/boost`](./boost/README.md) ([`SKILL.md`](./boost/SKILL.md)) | Reasoning | User-invoked | Iterative build, adversarial challenge, and verify loop for hard problems. | 16 |
 | [`/goal`](./goal/README.md) ([`SKILL.md`](./goal/SKILL.md)) | Autonomy | User-invoked | Run autonomously to completion with evidence-based verification checks. | 15 |
 | [`/learn`](./learn/README.md) ([`SKILL.md`](./learn/SKILL.md)) | Reflection | User-invoked | Propose durable rules or skills from session corrections before writing. | 15 |
+| [`principles`](./principles/README.md) ([`SKILL.md`](./principles/SKILL.md)) | Principles | Model-invoked | Progressive-disclosure index of 21 engineering principles with compact rules + deep human docs. | 32 |
