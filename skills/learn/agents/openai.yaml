@@ -1,0 +1,5 @@
+interface:
+  display_name: "Learn"
+  short_description: "Propose durable rules or skills from session corrections before writing"
+policy:
+  allow_implicit_invocation: false

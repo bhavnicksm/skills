@@ -1,0 +1,5 @@
+interface:
+  display_name: "Goal"
+  short_description: "Autonomous run-to-done execution with evidence-based completion checks"
+policy:
+  allow_implicit_invocation: false

@@ -17,3 +17,7 @@ All skills follow the [Agent Skills specification](https://agentskills.io/specif
 | [`/bruh`](./bruh/README.md) ([`SKILL.md`](./bruh/SKILL.md)) | Review | User-invoked | Skeptically audit a diff, commit, or agent session for hidden risks. | 17 |
 | [`/bakeoff`](./bakeoff/README.md) ([`SKILL.md`](./bakeoff/SKILL.md)) | Design | User-invoked | Build 3-6 throwaway parallel prototypes side-by-side on one canvas. | 16 |
 | [`/cook`](./cook/README.md) ([`SKILL.md`](./cook/SKILL.md)) | Polish | User-invoked | Autonomous visual/UI polish loop with fixed captures and fresh critics. | 14 |
+| [`/grill`](./grill/README.md) ([`SKILL.md`](./grill/SKILL.md)) | Planning | User-invoked | Interview one question at a time with a recommended answer first until aligned. | 15 |
+| [`/boost`](./boost/README.md) ([`SKILL.md`](./boost/SKILL.md)) | Reasoning | User-invoked | Iterative build, adversarial challenge, and verify loop for hard problems. | 16 |
+| [`/goal`](./goal/README.md) ([`SKILL.md`](./goal/SKILL.md)) | Autonomy | User-invoked | Run autonomously to completion with evidence-based verification checks. | 15 |
+| [`/learn`](./learn/README.md) ([`SKILL.md`](./learn/SKILL.md)) | Reflection | User-invoked | Propose durable rules or skills from session corrections before writing. | 15 |

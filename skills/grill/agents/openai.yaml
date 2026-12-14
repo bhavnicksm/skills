@@ -1,0 +1,5 @@
+interface:
+  display_name: "Grill"
+  short_description: "Interview one question at a time with recommended answers before coding"
+policy:
+  allow_implicit_invocation: false
