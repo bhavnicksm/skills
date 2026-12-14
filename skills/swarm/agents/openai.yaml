@@ -1,0 +1,5 @@
+interface:
+  display_name: "Swarm"
+  short_description: "Split work into independent subtasks and run parallel subagents"
+policy:
+  allow_implicit_invocation: false

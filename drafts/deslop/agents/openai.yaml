@@ -1,0 +1,5 @@
+interface:
+  display_name: "Deslop"
+  short_description: "Remove AI code slop from a diff or files while preserving behavior"
+policy:
+  allow_implicit_invocation: false

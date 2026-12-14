@@ -1,0 +1,5 @@
+interface:
+  display_name: "10x"
+  short_description: "Benchmark-driven optimization loop keeping only measured wins"
+policy:
+  allow_implicit_invocation: false

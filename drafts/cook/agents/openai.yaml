@@ -1,0 +1,5 @@
+interface:
+  display_name: "Cook"
+  short_description: "Autonomous visual/UI polish loop with fixed captures and fresh critics"
+policy:
+  allow_implicit_invocation: false

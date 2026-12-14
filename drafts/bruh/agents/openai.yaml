@@ -1,0 +1,5 @@
+interface:
+  display_name: "Bruh"
+  short_description: "Skeptically audit a diff, commit, or agent session for hidden risks"
+policy:
+  allow_implicit_invocation: false

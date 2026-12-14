@@ -1,0 +1,5 @@
+interface:
+  display_name: "Game"
+  short_description: "Turn any concept into a playable interactive learning game"
+policy:
+  allow_implicit_invocation: false

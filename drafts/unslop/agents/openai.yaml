@@ -1,0 +1,5 @@
+interface:
+  display_name: "Unslop"
+  short_description: "Strip AI writing tells from prose while keeping the author's voice"
+policy:
+  allow_implicit_invocation: false

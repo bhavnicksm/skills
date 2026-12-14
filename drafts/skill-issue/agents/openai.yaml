@@ -1,0 +1,5 @@
+interface:
+  display_name: "Skill Issue"
+  short_description: "Author 10 easy/medium/hard evals and benchmark a skill in isolation"
+policy:
+  allow_implicit_invocation: false

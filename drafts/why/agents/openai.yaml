@@ -1,0 +1,5 @@
+interface:
+  display_name: "Why"
+  short_description: "Uncover design rationale, tradeoffs, and git history behind code"
+policy:
+  allow_implicit_invocation: false

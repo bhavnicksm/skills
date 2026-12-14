@@ -1,0 +1,5 @@
+interface:
+  display_name: "Bakeoff"
+  short_description: "Build throwaway parallel prototypes side-by-side on one canvas"
+policy:
+  allow_implicit_invocation: false

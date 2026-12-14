@@ -11,10 +11,12 @@ Drafts live outside `skills/` so `npx skills add` and plugin manifests never ins
 ## Active drafts
 
 - [`skill-issue`](./skill-issue/SKILL.md) — Set up the `skill-issue` harness if missing, fan out parallel subagents to author 10 easy/medium/hard eval samples, and run isolated baseline-vs-treatment or A/B/N evaluation.
-
-## Planned
-
-- **Hygiene:** `unslop` (strip AI tells from prose), `deslop` (pre-commit code slop cleanup)
-- **Perf engineering:** `/10x` (or `/10xit` — Tobi's 10x optimization loop: honest benchmarking, profiling, baseline-vs-treatment verification, deleting non-winners until hitting a real 10x win)
-- **Explanation & comprehension:** `how` (subsystem mental models), `why` (design rationale & history), `/game` (turn any topic or concept into a playable interactive learning game, inspired by [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)), and companion explanation workflows alongside `/duck`
-- **Prompt & agent meta-workflows:** `/bruh` ("what did you do bruh?" — diff/session interrogation of what an agent or commit actually changed, assumed, or broke), `/bakeoff` (spin up parallel throwaway prototypes side-by-side — e.g. on a Paper canvas or standalone HTML canvas — to experience options firsthand before committing), `/cook` (long-running autonomous visual/UI/3D/game polish loop with reference targets, side-by-side comparisons, zero-context calibrated critics, and persistent round state, inspired by [Leonxlnx/cook](https://github.com/Leonxlnx/cook))
+- [`unslop`](./unslop/SKILL.md) — Strip AI writing tells from prose while keeping the author's meaning and voice.
+- [`deslop`](./deslop/SKILL.md) — Remove AI-generated code slop from a diff or files while preserving behavior.
+- [`10x`](./10x/SKILL.md) — Honest, benchmark-driven optimization loop targeting a real 10x win, keeping only measured improvements.
+- [`how`](./how/SKILL.md) — Build a clear, code-grounded mental model of how a subsystem works end-to-end.
+- [`why`](./why/SKILL.md) — Uncover design rationale, tradeoffs, and git history behind why code exists as-is.
+- [`game`](./game/SKILL.md) — Turn any topic or concept into a playable self-contained interactive HTML learning game.
+- [`bruh`](./bruh/SKILL.md) — Skeptically audit a diff, commit, PR, or agent session for hidden assumptions and regressions.
+- [`bakeoff`](./bakeoff/SKILL.md) — Build 3–6 throwaway parallel prototypes side-by-side on one Paper or HTML canvas to experience options firsthand.
+- [`cook`](./cook/SKILL.md) — Autonomous multi-round visual/UI/3D/game polish loop with fixed captures, persistent round state, and fresh-context critics.

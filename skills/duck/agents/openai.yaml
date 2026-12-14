@@ -1,0 +1,5 @@
+interface:
+  display_name: "Duck"
+  short_description: "Rubber-duck debugging and single-pathway code trace walkthrough"
+policy:
+  allow_implicit_invocation: false
