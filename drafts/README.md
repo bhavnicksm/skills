@@ -8,12 +8,6 @@ Drafts live outside `skills/` so `npx skills add` and plugin manifests never ins
 ./scripts/link-skills.sh --drafts
 ```
 
-## Active Drafts
-
-- [`duck`](./duck/SKILL.md) — Rubber-duck debugging for a prod issue or bug, or a single-pathway trace walkthrough with Mermaid diagrams and exact `file:line` citations.
-- [`xqc`](./xqc/SKILL.md) — The skill that lets you rageprompt like xQc does: decodes rough intuition into senior domain concepts, surfaces unknown unknowns, shares what it decoded, then executes.
-- [`swarm`](./swarm/SKILL.md) — Parallelize complex research, adversarial review, or disjoint multi-file execution across scoped subagents with single-writer ownership and verified synthesis.
-
 ## Planned
 
 - **Hygiene:** `unslop` (strip AI tells from prose), `deslop` (pre-commit code slop cleanup)

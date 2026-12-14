@@ -84,7 +84,9 @@ Skills are split by **invocation mode** so manual workflows never hijack normal 
 ### User-invoked (`disable-model-invocation: true`)
 Explicit workflows you call on demand (slash command / skill name).
 
-*(Coming soon.)*
+- [`duck`](./skills/duck/SKILL.md) — Rubber-duck debugging and single-pathway trace walkthroughs.
+- [`xqc`](./skills/xqc/SKILL.md) — Decode rough intuition into senior domain concepts, then execute.
+- [`swarm`](./skills/swarm/SKILL.md) — Split work into independent tasks and run them in parallel.
 
 ### Model-invoked
 Guardrails and domain checklists the agent auto-applies when relevant.
