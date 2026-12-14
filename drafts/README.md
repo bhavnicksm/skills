@@ -8,6 +8,10 @@ Drafts live outside `skills/` so `npx skills add` and plugin manifests never ins
 ./scripts/link-skills.sh --drafts
 ```
 
+## Active drafts
+
+- [`skill-issue`](./skill-issue/SKILL.md) — Set up the `skill-issue` harness if missing, fan out parallel subagents to author 10 easy/medium/hard eval samples, and run isolated baseline-vs-treatment or A/B/N evaluation.
+
 ## Planned
 
 - **Hygiene:** `unslop` (strip AI tells from prose), `deslop` (pre-commit code slop cleanup)
