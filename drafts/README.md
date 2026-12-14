@@ -11,11 +11,12 @@ Drafts live outside `skills/` so `npx skills add` and plugin manifests never ins
 ## Active Drafts
 
 - [`duck`](./duck/SKILL.md) — Rubber-duck debugging for a prod issue or bug, or a single-pathway trace walkthrough with Mermaid diagrams and exact `file:line` citations.
-- [`xqc`](./xqc/SKILL.md) — High-entropy prompt translator that decodes fast, stream-of-consciousness brain-dumps and refines them with precise, domain-specific vocabulary before execution.
+- [`xqc`](./xqc/SKILL.md) — The skill that lets you rageprompt like xQc does: decodes rough intuition into senior domain concepts, surfaces unknown unknowns, shares what it decoded, then executes.
+- [`swarm`](./swarm/SKILL.md) — Parallelize complex research, adversarial review, or disjoint multi-file execution across scoped subagents with single-writer ownership and verified synthesis.
 
 ## Planned
 
 - **Hygiene:** `unslop` (strip AI tells from prose), `deslop` (pre-commit code slop cleanup)
 - **Perf engineering:** honest benchmarking, profiling, baseline-vs-treatment verification, deleting non-winners
 - **Explanation & comprehension:** `how` (subsystem mental models), `why` (design rationale & history), and companion explanation workflows alongside `/duck`
-- **Prompt & agent meta-workflows:** `/bruh` ("what did you do bruh?" — diff/session interrogation of what an agent or commit actually changed, assumed, or broke), `/swarm` (massively parallelize a task across partitioned subagents and synthesize the results), `/bakeoff` (spin up parallel throwaway prototypes side-by-side — e.g. on a Paper canvas or standalone HTML canvas — to experience options firsthand before committing)
+- **Prompt & agent meta-workflows:** `/bruh` ("what did you do bruh?" — diff/session interrogation of what an agent or commit actually changed, assumed, or broke), `/bakeoff` (spin up parallel throwaway prototypes side-by-side — e.g. on a Paper canvas or standalone HTML canvas — to experience options firsthand before committing)
