@@ -78,29 +78,26 @@ Most agent skill packs focus on web app boilerplate. These target the failure mo
 
 ## Skills
 
-Skills are split by **invocation mode** so manual workflows never hijack normal coding sessions:
-
-### User-invoked (`disable-model-invocation: true`)
-Explicit workflows you call on demand (slash command / skill name).
-
-- [`duck`](./skills/duck/SKILL.md) — Rubber-duck debugging and single-pathway trace walkthroughs.
-- [`xqc`](./skills/xqc/SKILL.md) — Decode rough novice prompts into senior domain concepts, then execute.
-- [`swarm`](./skills/swarm/SKILL.md) — Split work into independent tasks and run them in parallel.
-- [`skill-issue`](./skills/skill-issue/SKILL.md) — Author 10 easy/medium/hard eval samples and benchmark a skill in isolation.
-- [`unslop`](./skills/unslop/SKILL.md) — Strip AI writing tells from prose while keeping the author's meaning and voice.
-- [`deslop`](./skills/deslop/SKILL.md) — Remove AI-generated code slop from a diff or files while preserving behavior.
-- [`10x`](./skills/10x/SKILL.md) — Honest, benchmark-driven optimization loop targeting a real 10x win.
-- [`how`](./skills/how/SKILL.md) — Build a clear, code-grounded mental model of how a subsystem works end-to-end.
-- [`why`](./skills/why/SKILL.md) — Uncover design rationale, tradeoffs, and git history behind why code exists as-is.
-- [`game`](./skills/game/SKILL.md) — Turn any topic or concept into a playable self-contained interactive HTML learning game.
-- [`bruh`](./skills/bruh/SKILL.md) — Skeptically audit a diff, commit, PR, or agent session for hidden assumptions and regressions.
-- [`bakeoff`](./skills/bakeoff/SKILL.md) — Build 3–6 throwaway parallel prototypes side-by-side on one Paper or HTML canvas.
-- [`cook`](./skills/cook/SKILL.md) — Autonomous multi-round visual/UI/3D/game polish loop with fixed captures and fresh critics.
-
-### Model-invoked
-Guardrails and domain checklists the agent auto-applies when relevant.
-
-*(Coming soon.)*
+| Skill | Invoked by | Description |
+| --- | --- | --- |
+| [`/duck`](./skills/duck/SKILL.md) | User | Rubber-duck debugging and single-pathway code trace walkthroughs. |
+| [`/xqc`](./skills/xqc/SKILL.md) | User | Decode rough novice prompts into exact senior domain concepts, then execute. |
+| [`/swarm`](./skills/swarm/SKILL.md) | User | Split work into independent subtasks and run parallel subagents. |
+| [`/grill`](./skills/grill/SKILL.md) | User | Interview one question at a time with a recommended answer first until aligned. |
+| [`/boost`](./skills/boost/SKILL.md) | User | Iterative build, adversarial challenge, and verify loop for hard problems. |
+| [`/goal`](./skills/goal/SKILL.md) | User | Run autonomously to completion with evidence-based verification checks. |
+| [`/learn`](./skills/learn/SKILL.md) | User | Propose durable rules or skills from session corrections before writing. |
+| [`/unslop`](./skills/unslop/SKILL.md) | User | Strip AI writing tells from prose while keeping the author's meaning and voice. |
+| [`/deslop`](./skills/deslop/SKILL.md) | User | Remove AI-generated code slop from a diff or files while preserving behavior. |
+| [`/10x`](./skills/10x/SKILL.md) | User | Honest, benchmark-driven optimization loop targeting a real 10x win. |
+| [`/how`](./skills/how/SKILL.md) | User | Build a clear, code-grounded mental model of how a subsystem works end-to-end. |
+| [`/why`](./skills/why/SKILL.md) | User | Uncover design rationale, tradeoffs, and git history behind why code exists as-is. |
+| [`/game`](./skills/game/SKILL.md) | User | Turn any topic or concept into a playable self-contained interactive HTML learning game. |
+| [`/bruh`](./skills/bruh/SKILL.md) | User | Skeptically audit a diff, commit, PR, or agent session for hidden assumptions and regressions. |
+| [`/bakeoff`](./skills/bakeoff/SKILL.md) | User | Build 3–6 throwaway parallel prototypes side-by-side on one Paper or HTML canvas. |
+| [`/cook`](./skills/cook/SKILL.md) | User | Autonomous multi-round visual/UI/3D/game polish loop with fixed captures and fresh critics. |
+| [`/skill-issue`](./skills/skill-issue/SKILL.md) | User | Author 10 easy/medium/hard eval samples and benchmark a skill in isolation. |
+| [`principles`](./skills/principles/SKILL.md) | Model | Progressive-disclosure index of 21 engineering principles with compact rules + deep human docs. |
 
 > Looking for generic TDD, planning, or frontend polish skills? Use [obra/superpowers](https://github.com/obra/superpowers), [mattpocock/skills](https://github.com/mattpocock/skills), or [pbakaus/impeccable](https://github.com/pbakaus/impeccable) alongside this repo.
 
