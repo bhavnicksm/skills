@@ -1,0 +1,5 @@
+interface:
+  display_name: "Make Operations Idempotent"
+  short_description: "Make commands and retries safe to re-run from any state."
+policy:
+  allow_implicit_invocation: true

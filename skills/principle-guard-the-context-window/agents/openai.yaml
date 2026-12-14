@@ -1,0 +1,5 @@
+interface:
+  display_name: "Guard the Context Window"
+  short_description: "Keep bulky outputs and searches out of main context."
+policy:
+  allow_implicit_invocation: true

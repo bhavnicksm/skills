@@ -1,0 +1,5 @@
+interface:
+  display_name: "Laziness Protocol"
+  short_description: "Prefer the smallest direct solution; skip speculative layers."
+policy:
+  allow_implicit_invocation: true

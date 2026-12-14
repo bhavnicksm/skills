@@ -1,0 +1,5 @@
+interface:
+  display_name: "Subtract Before You Add"
+  short_description: "Delete dead code and redundant layers before adding."
+policy:
+  allow_implicit_invocation: true

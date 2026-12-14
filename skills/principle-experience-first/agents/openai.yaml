@@ -1,0 +1,5 @@
+interface:
+  display_name: "Experience First"
+  short_description: "Design from user experience backward, not code outward."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Encode Lessons in Structure"
+  short_description: "Encode recurring lessons in types, linters, or tests."
+policy:
+  allow_implicit_invocation: true

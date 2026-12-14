@@ -1,0 +1,5 @@
+interface:
+  display_name: "Minimize Reader Load"
+  short_description: "Keep control flow flat, explicit, and locally readable."
+policy:
+  allow_implicit_invocation: true

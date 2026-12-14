@@ -1,0 +1,5 @@
+interface:
+  display_name: "Cost-Aware Delegation"
+  short_description: "Right-size subagent model, context, and turn budgets."
+policy:
+  allow_implicit_invocation: true

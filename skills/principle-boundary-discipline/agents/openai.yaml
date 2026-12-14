@@ -1,0 +1,5 @@
+interface:
+  display_name: "Boundary Discipline"
+  short_description: "Validate at boundaries only; keep core logic pure."
+policy:
+  allow_implicit_invocation: true

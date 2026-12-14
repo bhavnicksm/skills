@@ -1,0 +1,5 @@
+interface:
+  display_name: "Migrate Callers Then Delete Legacy APIs"
+  short_description: "Migrate all callers and delete legacy APIs — no shims."
+policy:
+  allow_implicit_invocation: true

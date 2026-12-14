@@ -1,0 +1,5 @@
+interface:
+  display_name: "Sequence Verifiable Units"
+  short_description: "Order changes so every step builds and passes independently."
+policy:
+  allow_implicit_invocation: true

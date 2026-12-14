@@ -1,5 +1,0 @@
-interface:
-  display_name: "Principles"
-  short_description: "Self-loaded engineering principles index with compact on-demand rules."
-policy:
-  allow_implicit_invocation: true

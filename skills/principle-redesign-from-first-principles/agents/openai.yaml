@@ -1,0 +1,5 @@
+interface:
+  display_name: "Redesign From First Principles"
+  short_description: "Re-derive cleanly from first principles instead of bolting on patches."
+policy:
+  allow_implicit_invocation: true

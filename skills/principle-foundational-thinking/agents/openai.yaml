@@ -1,0 +1,5 @@
+interface:
+  display_name: "Foundational Thinking"
+  short_description: "Nail core data structures and invariants before scaffolding."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Separate Before Serializing Shared State"
+  short_description: "Isolate concurrent writers before adding locks."
+policy:
+  allow_implicit_invocation: true

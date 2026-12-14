@@ -97,7 +97,27 @@ Most agent skill packs focus on web app boilerplate. These target the failure mo
 | [`/bakeoff`](./skills/bakeoff/SKILL.md) | User | Build 3–6 throwaway parallel prototypes side-by-side on one Paper or HTML canvas. |
 | [`/cook`](./skills/cook/SKILL.md) | User | Autonomous multi-round visual/UI/3D/game polish loop with fixed captures and fresh critics. |
 | [`/skill-issue`](./skills/skill-issue/SKILL.md) | User | Author 10 easy/medium/hard eval samples and benchmark a skill in isolation. |
-| [`principles`](./skills/principles/SKILL.md) | Model | Progressive-disclosure index of 21 engineering principles with compact rules + deep human docs. |
+| [`principle-boundary-discipline`](./skills/principle-boundary-discipline/SKILL.md) | Model | Validate, narrow types, and handle errors only at system boundaries; keep core logic pure. |
+| [`principle-build-the-lever`](./skills/principle-build-the-lever/SKILL.md) | Model | Write small disposable scripts for repetitive edits, migrations, or checks instead of doing them by hand. |
+| [`principle-cost-aware-delegation`](./skills/principle-cost-aware-delegation/SKILL.md) | Model | Match model, context, and turn budget to subtask complexity; keep work inline when delegation overhead outweighs savings. |
+| [`principle-encode-lessons-in-structure`](./skills/principle-encode-lessons-in-structure/SKILL.md) | Model | Turn recurring mistakes into types, linters, tests, or schema checks instead of prose reminders. |
+| [`principle-exhaust-the-design-space`](./skills/principle-exhaust-the-design-space/SKILL.md) | Model | Generate genuinely distinct competing designs before committing instead of patching the first idea. |
+| [`principle-experience-first`](./skills/principle-experience-first/SKILL.md) | Model | Design from the user's lived experience backward to code, never from implementation convenience outward. |
+| [`principle-fix-root-causes`](./skills/principle-fix-root-causes/SKILL.md) | Model | Trace failures to their underlying mechanism and fix the cause, never silence symptoms or retry blindly. |
+| [`principle-foundational-thinking`](./skills/principle-foundational-thinking/SKILL.md) | Model | Nail core data structures, state invariants, and types before scaffolding features or UI. |
+| [`principle-guard-the-context-window`](./skills/principle-guard-the-context-window/SKILL.md) | Model | Keep large files, verbose logs, and broad searches out of main context via filtering or scoped subagents. |
+| [`principle-laziness-protocol`](./skills/principle-laziness-protocol/SKILL.md) | Model | Choose the smallest direct solution; do not add speculative layers, wrappers, or abstractions. |
+| [`principle-make-operations-idempotent`](./skills/principle-make-operations-idempotent/SKILL.md) | Model | Design commands, writes, and retries so re-running after a partial failure converges safely. |
+| [`principle-migrate-callers-then-delete-legacy-apis`](./skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md) | Model | Migrate every caller to the new API and delete the old path in the same effort — no dual-path shims. |
+| [`principle-minimize-reader-load`](./skills/principle-minimize-reader-load/SKILL.md) | Model | Make control flow flat, explicit, and locally readable without chasing indirection. |
+| [`principle-never-block-on-the-human`](./skills/principle-never-block-on-the-human/SKILL.md) | Model | Act autonomously on reversible work; only pause for genuinely irreversible or ambiguous product decisions. |
+| [`principle-outcome-oriented-execution`](./skills/principle-outcome-oriented-execution/SKILL.md) | Model | Drive planned rewrites and migrations all the way to the target end state instead of stopping at phase boundaries. |
+| [`principle-prove-it-works`](./skills/principle-prove-it-works/SKILL.md) | Model | Verify with fresh command output, tests, or live checks before claiming done — never trust stale or delegated claims. |
+| [`principle-redesign-from-first-principles`](./skills/principle-redesign-from-first-principles/SKILL.md) | Model | Re-derive the clean design from scratch when a new requirement fights the existing structure instead of bolting on patches. |
+| [`principle-separate-before-serializing-shared-state`](./skills/principle-separate-before-serializing-shared-state/SKILL.md) | Model | Isolate concurrent workers into separate files, branches, or worktrees before introducing locks or coordination. |
+| [`principle-sequence-verifiable-units`](./skills/principle-sequence-verifiable-units/SKILL.md) | Model | Order multi-step changes so every intermediate commit compiles, passes tests, and is independently revertible. |
+| [`principle-subtract-before-you-add`](./skills/principle-subtract-before-you-add/SKILL.md) | Model | Delete dead code, unused flags, and redundant layers before adding new code. |
+| [`principle-type-system-discipline`](./skills/principle-type-system-discipline/SKILL.md) | Model | Make invalid states unrepresentable with narrow types, discriminated unions, and exhaustive checks. |
 
 > Looking for generic TDD, planning, or frontend polish skills? Use [obra/superpowers](https://github.com/obra/superpowers), [mattpocock/skills](https://github.com/mattpocock/skills), or [pbakaus/impeccable](https://github.com/pbakaus/impeccable) alongside this repo.
 

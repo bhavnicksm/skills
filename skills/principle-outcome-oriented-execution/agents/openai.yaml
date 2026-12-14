@@ -1,0 +1,5 @@
+interface:
+  display_name: "Outcome-Oriented Execution"
+  short_description: "Drive migrations to the full target end state."
+policy:
+  allow_implicit_invocation: true

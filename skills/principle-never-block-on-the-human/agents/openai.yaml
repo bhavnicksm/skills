@@ -1,0 +1,5 @@
+interface:
+  display_name: "Never Block on the Human"
+  short_description: "Execute reversible work autonomously without unnecessary pauses."
+policy:
+  allow_implicit_invocation: true
