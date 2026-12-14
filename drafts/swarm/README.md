@@ -1,12 +1,12 @@
 # `/swarm`
 
-> Parallelize complex research, adversarial review, or disjoint multi-file execution across scoped subagents with single-writer ownership and verified synthesis.
+> Always fan out a task across parallel subagents — research, adversarial review, or disjoint execution — with exclusive write ownership and verified synthesis.
 
 ## What it does
 
-- **Decides whether fan-out is actually worth it:** skips subagents on simple single-file tasks so you don't burn turns or latency.
-- **Runs three clean parallel patterns:** read-only discovery (Explorer + Practitioner + Skeptic), disjoint-file execution slices, and adversarial review.
-- **Enforces hard safety invariants:** exclusive file ownership per writer, no recursive spawning, secret/permission preservation, and automatic sequential fallback when a harness has no subagent tool.
+- **Always fans out when invoked:** partitions every request into 2+ parallel workers (even focused tasks split cleanly into distinct lenses like Explorer + Practitioner + Skeptic).
+- **Runs three clean parallel patterns:** read-only discovery, disjoint-file execution slices, and adversarial review.
+- **Enforces hard safety invariants:** exclusive file ownership per writer, no recursive spawning, secret/permission preservation, and sequential fallback only when a harness has no subagent tool.
 
 ## Install
 
