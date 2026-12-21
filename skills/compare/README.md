@@ -2,11 +2,11 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.png" />
     <source media="(prefers-color-scheme: light)" srcset="./banner-light.png" />
-    <img alt="/bakeoff" src="./banner-light.png" width="100%" />
+    <img alt="/compare" src="./banner-light.png" width="100%" />
   </picture>
 </p>
 
-# `/bakeoff`
+# `/compare`
 
 > Build 3-6 throwaway parallel prototypes side-by-side on one canvas.
 
@@ -15,7 +15,7 @@ Spawns fresh-context workers to compare divergent options on a Paper or HTML can
 ## Install
 
 ```bash
-npx skills add bhavnicksm/skills --skill bakeoff
+npx skills add bhavnicksm/skills --skill compare
 ```
 
 Full agent instructions: [`SKILL.md`](./SKILL.md).

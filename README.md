@@ -94,7 +94,7 @@ Most agent skill packs focus on web app boilerplate. These target the failure mo
 | [`/why`](./skills/why/SKILL.md) | User | Uncover design rationale, tradeoffs, and git history behind why code exists as-is. |
 | [`/game`](./skills/game/SKILL.md) | User | Turn any topic or concept into a playable self-contained interactive HTML learning game. |
 | [`/bruh`](./skills/bruh/SKILL.md) | User | Skeptically audit a diff, commit, PR, or agent session for hidden assumptions and regressions. |
-| [`/bakeoff`](./skills/bakeoff/SKILL.md) | User | Build 3–6 throwaway parallel prototypes side-by-side on one Paper or HTML canvas. |
+| [`/compare`](./skills/compare/SKILL.md) | User | Build 3–6 throwaway parallel prototypes side-by-side on one Paper or HTML canvas. |
 | [`/cook`](./skills/cook/SKILL.md) | User | Autonomous multi-round visual/UI/3D/game polish loop with fixed captures and fresh critics. |
 | [`/skill-issue`](./skills/skill-issue/SKILL.md) | User | Author 10 easy/medium/hard eval samples and benchmark a skill in isolation. |
 | [`principle-boundary-discipline`](./skills/principle-boundary-discipline/SKILL.md) | Model | Validate, narrow types, and handle errors only at system boundaries; keep core logic pure. |
