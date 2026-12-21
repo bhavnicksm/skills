@@ -88,6 +88,7 @@ Most agent skill packs focus on web app boilerplate. These target the failure mo
 | [`/deslop`](./skills/deslop/SKILL.md) | User | Remove AI-generated code slop from a diff or files while preserving behavior. |
 | [`/10x`](./skills/10x/SKILL.md) | User | Honest, benchmark-driven optimization loop targeting a real 10x win. |
 | [`/compare`](./skills/compare/SKILL.md) | User | Build 3–6 throwaway parallel prototypes side-by-side on one Paper or HTML canvas. |
+| [`/cook`](./skills/cook/SKILL.md) | User | Autonomous multi-round visual/UI polish loop with fixed captures and fresh-context median critics. |
 | [`/skill-issue`](./skills/skill-issue/SKILL.md) | User | Author 10 easy/medium/hard eval samples and benchmark a skill in isolation. |
 | [`principle-boundary-discipline`](./skills/principle-boundary-discipline/SKILL.md) | Model | Validate, narrow types, and handle errors only at system boundaries; keep core logic pure. |
 | [`principle-build-the-lever`](./skills/principle-build-the-lever/SKILL.md) | Model | Write small disposable scripts for repetitive edits, migrations, or checks instead of doing them by hand. |

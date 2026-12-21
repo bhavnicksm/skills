@@ -12,6 +12,7 @@ All skills follow the [Agent Skills specification](https://agentskills.io/specif
 | [`/deslop`](./deslop/README.md) ([`SKILL.md`](./deslop/SKILL.md)) | Hygiene | User-invoked | Remove AI-generated code slop from a diff or files while preserving behavior. | 50 |
 | [`/10x`](./10x/README.md) ([`SKILL.md`](./10x/SKILL.md)) | Performance | User-invoked | Hunt for a real 10x speedup via benchmark-driven profiling and iteration. | 41 |
 | [`/compare`](./compare/README.md) ([`SKILL.md`](./compare/SKILL.md)) | Design | User-invoked | Build 3-6 throwaway parallel prototypes side-by-side on one canvas. | 39 |
+| [`/cook`](./cook/README.md) ([`SKILL.md`](./cook/SKILL.md)) | Design | User-invoked | Autonomous multi-round visual/UI polish loop with fixed captures and fresh-context median critics. | 39 |
 | [`/goal`](./goal/README.md) ([`SKILL.md`](./goal/SKILL.md)) | Autonomy | User-invoked | Run autonomously to completion with evidence-based verification checks. | 16 |
 | [`principle-boundary-discipline`](./principle-boundary-discipline/README.md) ([`SKILL.md`](./principle-boundary-discipline/SKILL.md)) | Principles | Model-invoked | Validate, narrow types, and handle errors only at system boundaries; keep core logic pure. | 11 |
 | [`principle-build-the-lever`](./principle-build-the-lever/README.md) ([`SKILL.md`](./principle-build-the-lever/SKILL.md)) | Principles | Model-invoked | Write small disposable scripts for repetitive edits, migrations, or checks instead of doing them by hand. | 12 |
