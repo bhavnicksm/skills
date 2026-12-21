@@ -16,7 +16,7 @@ Keep all run state on disk so the loop survives context resets without restartin
 - `cook/ROUNDS.md` — append-only ledger per round (focus, measured checks, critic scores + median, calibration offset, user feedback, decisions).
 - `cook/refs/`, `cook/stills/rNN/`, `cook/compare/rNN/` — numbered references, per-round captures, and side-by-side composites (`reference | current`).
 
-**Resume rule:** If `cook/BRIEF.md` exists and is not shipped, read `BRIEF.md`, `SHOTS.md`, and the last 2 `ROUNDS.md` entries, then continue the next round immediately — never re-ask intake questions or rebuild what already works. If `cook/` holds a shipped run, archive it to `cook-archive/<date>/` before starting fresh.
+**Resume rule:** If `cook/BRIEF.md` exists and is not shipped, read `BRIEF.md`, `SHOTS.md`, and the last 2 `ROUNDS.md` entries; if the bar or round/time cap is already met, resume at Phase C (await approval) instead of starting another round — otherwise continue the next round immediately without re-asking intake questions or rebuilding what already works. If `cook/` holds a shipped run, archive it to `cook-archive/<date>/` before starting fresh.
 
 ## Phase A — Intake Once & Capture Harness
 
@@ -31,7 +31,7 @@ Each round:
 1. **Pick focus:** Open user feedback beats everything; otherwise attack the **weakest dimension in the weakest shot** in depth. Fan out independent fixes across parallel subagents with exclusive file ownership (no recursive subagents).
 2. **Capture & measure:** Re-run the exact same shot presets, generate side-by-side composites, and run objective checks.
 3. **Fresh-context critics decide progress:** Spawn **2+ parallel critic subagents** with **fresh context windows** (seeing *only* the side-by-side images and rubric — never builder rationale or prior scores; vary model families when available) to score every dimension and list the top concrete defects. Use the **calibrated median** — your own self-grade is logged only, never decisive and never a reason to stop early.
-4. **Plateau & regression guard:** If a round regresses a previously passing shot, revert the regressing change. If **2 consecutive rounds** fail to move the weakest score, stop micro-tweaking surface values and rethink the structural approach (layout, lighting model, shader/asset pipeline).
+4. **Plateau & regression guard:** If a round regresses a previously passing shot, revert the regressing change and re-capture stills before logging or sharing. If **2 consecutive rounds** fail to move the weakest score, stop micro-tweaking surface values and rethink the structural approach (layout, lighting model, shader/asset pipeline).
 5. **Log & share non-blocking:** Append the round to `cook/ROUNDS.md` and send the user the stills + a short note (what changed, measured checks, calibrated scores, next focus) **without pausing** to wait for a reply.
 
 ## Phase C — Stop Check & Ship Gate
