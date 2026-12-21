@@ -1,5 +1,0 @@
-interface:
-  display_name: "How"
-  short_description: "Build a code-grounded mental model of how a subsystem works"
-policy:
-  allow_implicit_invocation: false

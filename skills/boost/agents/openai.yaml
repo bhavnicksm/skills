@@ -1,5 +1,0 @@
-interface:
-  display_name: "Boost"
-  short_description: "Iterative build, adversarial challenge, and verify loop for hard problems"
-policy:
-  allow_implicit_invocation: false

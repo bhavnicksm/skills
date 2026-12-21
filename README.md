@@ -83,19 +83,11 @@ Most agent skill packs focus on web app boilerplate. These target the failure mo
 | [`/duck`](./skills/duck/SKILL.md) | User | Rubber-duck debugging and single-pathway code trace walkthroughs. |
 | [`/xqc`](./skills/xqc/SKILL.md) | User | Decode rough novice prompts into exact senior domain concepts, then execute. |
 | [`/swarm`](./skills/swarm/SKILL.md) | User | Split work into independent subtasks and run parallel subagents. |
-| [`/grill`](./skills/grill/SKILL.md) | User | Interview one question at a time with a recommended answer first until aligned. |
-| [`/boost`](./skills/boost/SKILL.md) | User | Iterative build, adversarial challenge, and verify loop for hard problems. |
 | [`/goal`](./skills/goal/SKILL.md) | User | Run autonomously to completion with evidence-based verification checks. |
-| [`/learn`](./skills/learn/SKILL.md) | User | Propose durable rules or skills from session corrections before writing. |
 | [`/unslop`](./skills/unslop/SKILL.md) | User | Strip AI writing tells from prose while keeping the author's meaning and voice. |
 | [`/deslop`](./skills/deslop/SKILL.md) | User | Remove AI-generated code slop from a diff or files while preserving behavior. |
 | [`/10x`](./skills/10x/SKILL.md) | User | Honest, benchmark-driven optimization loop targeting a real 10x win. |
-| [`/how`](./skills/how/SKILL.md) | User | Build a clear, code-grounded mental model of how a subsystem works end-to-end. |
-| [`/why`](./skills/why/SKILL.md) | User | Uncover design rationale, tradeoffs, and git history behind why code exists as-is. |
-| [`/game`](./skills/game/SKILL.md) | User | Turn any topic or concept into a playable self-contained interactive HTML learning game. |
-| [`/bruh`](./skills/bruh/SKILL.md) | User | Skeptically audit a diff, commit, PR, or agent session for hidden assumptions and regressions. |
 | [`/compare`](./skills/compare/SKILL.md) | User | Build 3–6 throwaway parallel prototypes side-by-side on one Paper or HTML canvas. |
-| [`/cook`](./skills/cook/SKILL.md) | User | Autonomous multi-round visual/UI/3D/game polish loop with fixed captures and fresh critics. |
 | [`/skill-issue`](./skills/skill-issue/SKILL.md) | User | Author 10 easy/medium/hard eval samples and benchmark a skill in isolation. |
 | [`principle-boundary-discipline`](./skills/principle-boundary-discipline/SKILL.md) | Model | Validate, narrow types, and handle errors only at system boundaries; keep core logic pure. |
 | [`principle-build-the-lever`](./skills/principle-build-the-lever/SKILL.md) | Model | Write small disposable scripts for repetitive edits, migrations, or checks instead of doing them by hand. |
