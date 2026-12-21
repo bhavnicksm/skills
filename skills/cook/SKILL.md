@@ -22,7 +22,8 @@ Keep all run state on disk so the loop survives context resets without restartin
 
 1. **One intake, then autonomy:** Ask every open question in **one** message, each with an explicit default so the user can reply `"defaults"` (skip anything already answered; if nothing is open, start immediately). After writing `cook/BRIEF.md`, do not stall asking questions — decide, log in `cook/ROUNDS.md`, and keep moving.
 2. **Study references & lock the bar:** Inspect every reference at full size before editing. Set a numeric target per dimension (e.g., layout/composition, lighting/color, typography/materials, detail density, motion/responsiveness). Whenever the user estimates a lower score than the critics, record the gap as a **calibration offset** and apply it to all subsequent scores.
-3. **Build the capture harness before Round 1:** Automate fixed-shot captures (`cook/SHOTS.md`), side-by-side composites (`reference | current`), and objective measurements (contrast/color diff, console/runtime errors, frame time, layout overflow). Keep **measured** numbers strictly separate from **eyeballed** critic scores — never fabricate or claim an unrun check.
+3. **Visual slop ban (unless the brief/reference explicitly asks for it):** Never add eyebrow labels, monospace uppercase filler, random serif fonts, purple gradients, beige washes, `01`/`02`/`03` step counters, glowing orbs, shockwave rings, decorative particles, or em dashes; match the reference palette without washing out or oversaturating.
+4. **Build the capture harness before Round 1:** Automate fixed-shot captures (`cook/SHOTS.md`), side-by-side composites (`reference | current`), and objective measurements (contrast/color diff, console/runtime errors, frame time, layout overflow). Keep **measured** numbers strictly separate from **eyeballed** critic scores — never fabricate or claim an unrun check.
 
 ## Phase B — Autonomous Round Loop
 
